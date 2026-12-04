@@ -18,18 +18,6 @@ proxies:
   servername: bobaibiba.site
   client-fingerprint: chrome
 - name: 🇫🇮 芬兰 (Finland) 02 - xiaohe
-  server: 77.90.161.15
-  port: 443
-  udp: true
-  type: vless
-  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
-  tls: true
-  servername: help-b8i3.saffronheath.org
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-- name: 🇫🇮 芬兰 (Finland) 03 - xiaohe
   server: 45.144.234.157
   port: 14430
   udp: true
@@ -40,21 +28,32 @@ proxies:
     path: /vless
     headers:
       Host: 45.144.234.157
-- name: 🇫🇮 芬兰 (Finland) 04 - xiaohe
-  server: 93.152.207.129
+- name: 🇫🇮 芬兰 (Finland) 03 - xiaohe
+  server: 77.83.247.149
   port: 443
   udp: true
   type: vless
-  uuid: a3b65e6f-da5e-408b-ad9a-e3f648e6ccec
+  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: LPqRbhd020-u9Lm1VtknigsaXl9NDG8a9JMzIM-VTw8
-    short-id: c38562fdef3aacd2
-  servername: eb8169g.fi21.hopnode.icu
+    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
+    short-id: 1b430b2d
+  servername: www.cloudflare.com
   client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 7ca71fc7a469
+- name: 🇫🇮 芬兰 (Finland) 04 - xiaohe
+  server: 45.15.186.177
+  port: 23545
+  udp: true
+  type: vless
+  uuid: 254c0d38-c3b3-46cc-879b-b16191c1a7fb
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0
+    short-id: 4c9499e6fc251e0c
+  servername: fi-1.udpstream.shop
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
