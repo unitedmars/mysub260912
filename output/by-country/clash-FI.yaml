@@ -46,7 +46,7 @@ proxies:
   port: 23545
   udp: true
   type: vless
-  uuid: 254c0d38-c3b3-46cc-879b-b16191c1a7fb
+  uuid: fafb42e6-7d81-40aa-bf4d-e849f4136a5b
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
