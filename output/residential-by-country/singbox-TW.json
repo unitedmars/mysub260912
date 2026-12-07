@@ -6,6 +6,18 @@
     {
       "type": "anytls",
       "tag": "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaohe",
+      "server": "a54ge.df6h451rh.xin",
+      "server_port": 443,
+      "password": "0324fbc29561",
+      "tls": {
+        "enabled": true,
+        "server_name": "docs.microsoft.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "anytls",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaohe",
       "server": "mfjh645drfj1dr6j5.df6h451rh.xin",
       "server_port": 443,
       "password": "0324fbc29561",
@@ -13,29 +25,6 @@
         "enabled": true,
         "server_name": "px.ads.linkedin.com",
         "insecure": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaohe",
-      "server": "tww.cf.877774.xyz",
-      "server_port": 443,
-      "uuid": "2c366360-0333-4738-9423-6d5b378e3594",
-      "tls": {
-        "enabled": true,
-        "server_name": "tw1.bbusxxxh.top",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/images",
-        "headers": {
-          "Host": "tw1.bbusxxxh.top"
-        }
       }
     },
     {
