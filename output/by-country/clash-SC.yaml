@@ -18,6 +18,16 @@ proxies:
   servername: betmenvpn.store
   client-fingerprint: firefox
 - name: 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
+  server: unlodduva.mvp-rk.site
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3ba290ff-83c2-47f4-8332-6de45626598b
+  flow: xtls-rprx-vision
+  tls: true
+  servername: unlodduva.mvp-rk.site
+  skip-cert-verify: false
+- name: 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
   server: 45.145.56.45
   port: 443
   udp: true
@@ -37,6 +47,7 @@ proxy-groups:
   - AUTO
   - 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
+  - 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -44,5 +55,6 @@ proxy-groups:
   proxies:
   - 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
+  - 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
 rules:
 - MATCH,PROXIES
