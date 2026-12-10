@@ -4,15 +4,26 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
+      "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
-      "server": "tr-bur-01.theunknows.com",
-      "server_port": 444,
-      "password": "a8dffcbf-d83e-4711-8694-3a865c39704f",
+      "server": "45.141.148.251",
+      "server_port": 2083,
+      "uuid": "a12875f4-5f79-463c-8f16-6b4099ccb24c",
       "tls": {
         "enabled": true,
-        "server_name": "tr-bur-01.theunknows.com",
-        "insecure": false
+        "server_name": "45.141.148.251",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "insta-52d8d9b3"
       }
     },
     {
@@ -24,12 +35,39 @@
       "password": "T199MCnogZBKi0QJdcSgUnoL3U9wl7t1"
     },
     {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 03 - xiaohe",
+      "server": "45.141.148.251",
+      "server_port": 2087,
+      "uuid": "a12875f4-5f79-463c-8f16-6b4099ccb24c",
+      "tls": {
+        "enabled": true,
+        "server_name": "45.141.148.251",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/yt-28aa510a",
+        "headers": {
+          "Host": "45.141.148.251"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
-        "🇹🇷 土耳其 (Turkey) 02 - xiaohe"
+        "🇹🇷 土耳其 (Turkey) 02 - xiaohe",
+        "🇹🇷 土耳其 (Turkey) 03 - xiaohe"
       ]
     },
     {
@@ -37,7 +75,8 @@
       "tag": "auto",
       "outbounds": [
         "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
-        "🇹🇷 土耳其 (Turkey) 02 - xiaohe"
+        "🇹🇷 土耳其 (Turkey) 02 - xiaohe",
+        "🇹🇷 土耳其 (Turkey) 03 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
