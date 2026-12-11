@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇸 塞尔维亚 (Serbia) 01 - xiaohe
-  server: static-7wpa.sagereef.org
+  server: 150.40.126.36
   port: 443
   udp: true
   type: vless
@@ -13,6 +13,7 @@ proxies:
   tls: true
   servername: static-7wpa.sagereef.org
   skip-cert-verify: false
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
