@@ -13,35 +13,32 @@ proxies:
   tls: true
   servername: myrtle-sound.cdn.cachefleet.com
   skip-cert-verify: false
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: 86851c9f1da3ba07
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  server: 45.132.178.181
-  port: 443
+  server: 103.88.243.142
+  port: 11592
   udp: true
-  type: vless
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30
-    short-id: ce4cd8d433634055
-  servername: user-ru24.nfnpx.online
-  client-fingerprint: firefox
+  type: hysteria2
+  password: 41edb44c8e
+  sni: srv-17e124.21freedom.net
+  skip-cert-verify: true
 - name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  server: 176.109.108.223
-  port: 443
+  server: 130.49.10.5
+  port: 8443
   udp: true
   type: vless
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
-  flow: xtls-rprx-vision
+  uuid: 00754787-07b0-f4b2-912e-a73ac0adcfb0
   tls: true
   reality-opts:
-    public-key: CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30
-    short-id: ce4cd8d433634055
-  servername: user-ru24.nfnpx.online
-  client-fingerprint: firefox
+    public-key: -GbQJg3bnEGEVFjVaRRu01cgF1f0K_maI4d5MWtMb28
+  servername: www.epson.com
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: TunService
 proxy-groups:
 - name: PROXIES
   type: select
