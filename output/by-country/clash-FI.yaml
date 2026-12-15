@@ -11,31 +11,30 @@ proxies:
   type: vless
   uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
 - name: 🇫🇮 芬兰 (Finland) 02 - xiaohe
-  server: 178.214.125.6
-  port: 443
+  server: 95.216.27.15
+  port: 2054
   udp: true
   type: vless
-  uuid: 8e0f350a-d57a-4f59-945a-1ca52efda968
-  flow: xtls-rprx-vision
+  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
   tls: true
   reality-opts:
-    public-key: ZxCwJxbsZWJYYCPzeWj7_fxJMVhwh4XGfpvjmEIQjHY
-    short-id: 6172ba9cffe9c22f
-  servername: 7k2mx9qvwp.mail.ru
-  client-fingerprint: firefox
+    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
+    short-id: abc0f18b2c98bc7e
+  servername: www.google.com
+  client-fingerprint: chrome
 - name: 🇫🇮 芬兰 (Finland) 03 - xiaohe
-  server: ru25.addonway.top
+  server: 77.83.247.149
   port: 443
   udp: true
   type: vless
-  uuid: 834f621a-8033-4529-b1be-7eae628b256c
+  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 7FHkLyvjMXLuRv_BUv5ZMcj-Ik73-x0q6Uy0X6EjLxY
-    short-id: cf87d86271b63fcb
-  servername: ru25.addonway.top
-  client-fingerprint: firefox
+    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
+    short-id: 1b430b2d
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
