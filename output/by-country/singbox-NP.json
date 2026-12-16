@@ -5,13 +5,15 @@
   "outbounds": [
     {
       "type": "vmess",
-      "tag": "🇨🇳 CN 01 - xiaohe",
-      "server": "120.48.133.162",
-      "server_port": 10086,
-      "uuid": "44e4b174-fc3d-44da-94c5-4ef12ddedd33",
+      "tag": "🇳🇵 尼泊尔 (Nepal) 01 - xiaohe",
+      "server": "147.136.86.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
-      "transport": {
-        "type": "ws"
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -19,14 +21,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇳 CN 01 - xiaohe"
+        "🇳🇵 尼泊尔 (Nepal) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇳 CN 01 - xiaohe"
+        "🇳🇵 尼泊尔 (Nepal) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
