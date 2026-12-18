@@ -6,7 +6,7 @@
     {
       "type": "vless",
       "tag": "🇳🇴 挪威 (Norway) 01 - xiaohe",
-      "server": "82.40.51.7",
+      "server": "84.75.165.25",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -15,7 +15,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
