@@ -12,36 +12,40 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇹🇼 中国台湾 (Taiwan) 02 - xiaohe",
-      "server": "136.176.200.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
+      "server": "136.176.200.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇹🇼 中国台湾 (Taiwan) 03 - xiaohe",
-      "server": "136.176.200.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "server": "www.npmjs.com",
+      "server_port": 443,
+      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "xx.jimobenpao.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ]
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "xx.jimobenpao.com"
+        }
       }
     },
     {
       "type": "vmess",
       "tag": "🇹🇼 中国台湾 (Taiwan) 04 - xiaohe",
-      "server": "136.176.200.17",
-      "server_port": 1270,
+      "server": "136.176.200.15",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -64,8 +68,34 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇹🇼 中国台湾 (Taiwan) 06 - xiaohe",
+      "server": "136.176.200.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 07 - xiaohe",
+      "server": "136.176.200.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 08 - xiaohe",
       "server": "136.176.200.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -86,26 +116,52 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 07 - xiaohe",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 09 - xiaohe",
       "server": "103.115.109.49",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "https://t.me/oneclickvpnkeys",
+        "server_name": "https",
         "insecure": true
       }
     },
     {
       "type": "hysteria2",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 08 - xiaohe",
-      "server": "vpn-tw-002.fastervpn.world",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 10 - xiaohe",
+      "server": "160.187.100.109",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "speedtest.tinkoff.ru",
+        "server_name": "127.0.0.1",
         "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 11 - xiaohe",
+      "server": "104.18.93.7",
+      "server_port": 443,
+      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
+      "tls": {
+        "enabled": true,
+        "server_name": "xx.jimobenpao.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "xx.jimobenpao.com"
+        }
       }
     },
     {
@@ -120,7 +176,10 @@
         "🇹🇼 中国台湾 (Taiwan) 05 - xiaohe",
         "🇹🇼 中国台湾 (Taiwan) 06 - xiaohe",
         "🇹🇼 中国台湾 (Taiwan) 07 - xiaohe",
-        "🇹🇼 中国台湾 (Taiwan) 08 - xiaohe"
+        "🇹🇼 中国台湾 (Taiwan) 08 - xiaohe",
+        "🇹🇼 中国台湾 (Taiwan) 09 - xiaohe",
+        "🇹🇼 中国台湾 (Taiwan) 10 - xiaohe",
+        "🇹🇼 中国台湾 (Taiwan) 11 - xiaohe"
       ]
     },
     {
@@ -134,7 +193,10 @@
         "🇹🇼 中国台湾 (Taiwan) 05 - xiaohe",
         "🇹🇼 中国台湾 (Taiwan) 06 - xiaohe",
         "🇹🇼 中国台湾 (Taiwan) 07 - xiaohe",
-        "🇹🇼 中国台湾 (Taiwan) 08 - xiaohe"
+        "🇹🇼 中国台湾 (Taiwan) 08 - xiaohe",
+        "🇹🇼 中国台湾 (Taiwan) 09 - xiaohe",
+        "🇹🇼 中国台湾 (Taiwan) 10 - xiaohe",
+        "🇹🇼 中国台湾 (Taiwan) 11 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

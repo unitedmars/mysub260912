@@ -29,6 +29,17 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇦🇺 澳大利亚 (Australia) 04 - xiaohe
+  server: 203.57.51.177
+  port: 8443
+  udp: true
+  type: vless
+  uuid: cc6d1712-d08a-4462-b468-772f3aa772d9
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 203.57.51.177
 proxy-groups:
 - name: PROXIES
   type: select
@@ -37,6 +48,7 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 01 - xiaohe
   - 🇦🇺 澳大利亚 (Australia) 02 - xiaohe
   - 🇦🇺 澳大利亚 (Australia) 03 - xiaohe
+  - 🇦🇺 澳大利亚 (Australia) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -45,5 +57,6 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 01 - xiaohe
   - 🇦🇺 澳大利亚 (Australia) 02 - xiaohe
   - 🇦🇺 澳大利亚 (Australia) 03 - xiaohe
+  - 🇦🇺 澳大利亚 (Australia) 04 - xiaohe
 rules:
 - MATCH,PROXIES
