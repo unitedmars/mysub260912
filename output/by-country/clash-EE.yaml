@@ -23,7 +23,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇪🇪 爱沙尼亚 (Estonia) 03 - xiaohe
-  server: germanyhetz.onlineblog.ir
+  server: 2.27.243.120
   port: 443
   udp: true
   type: vless
@@ -36,7 +36,7 @@ proxies:
   httpupgrade-opts:
     path: /
     headers:
-      Host: ''
+      Host: germanyhetz.onlineblog.ir
 proxy-groups:
 - name: PROXIES
   type: select
