@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇩 印尼 (Indonesia) 01 - xiaohe
-  server: 87.229.48.16
+  server: 87.229.48.7
   port: 52014
   udp: true
   type: vless
@@ -16,7 +16,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: random
 - name: 🇮🇩 印尼 (Indonesia) 02 - xiaohe
   server: 87.229.48.17
   port: 1270
@@ -29,6 +29,27 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇩 印尼 (Indonesia) 03 - xiaohe
+  server: 87.229.48.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇮🇩 印尼 (Indonesia) 04 - xiaohe
+  server: 172.235.244.154
+  port: 2443
+  udp: true
+  type: hysteria2
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  sni: ja.freeguard.org
+  skip-cert-verify: false
+- name: 🇮🇩 印尼 (Indonesia) 05 - xiaohe
   server: 87.229.48.15
   port: 11371
   udp: true
@@ -39,14 +60,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇩 印尼 (Indonesia) 04 - xiaohe
-  server: 172.235.244.154
-  port: 2443
-  udp: true
-  type: hysteria2
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  sni: ja.freeguard.org
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -56,6 +69,7 @@ proxy-groups:
   - 🇮🇩 印尼 (Indonesia) 02 - xiaohe
   - 🇮🇩 印尼 (Indonesia) 03 - xiaohe
   - 🇮🇩 印尼 (Indonesia) 04 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -65,5 +79,6 @@ proxy-groups:
   - 🇮🇩 印尼 (Indonesia) 02 - xiaohe
   - 🇮🇩 印尼 (Indonesia) 03 - xiaohe
   - 🇮🇩 印尼 (Indonesia) 04 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 05 - xiaohe
 rules:
 - MATCH,PROXIES
