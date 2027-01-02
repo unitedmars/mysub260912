@@ -4,31 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🌐 其他地区 (Other) 01 - xiaohe",
-      "server": "104.16.231.132",
-      "server_port": 443,
-      "uuid": "73cb2e66-0fe3-463d-96b5-ddc2ffbb7050",
-      "tls": {
-        "enabled": true,
-        "server_name": "lay-prairie-corporation-lines.trycloudflare.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/AXiiovrXQp",
-        "headers": {
-          "Host": "lay-prairie-corporation-lines.trycloudflare.com"
-        }
-      }
-    },
-    {
       "type": "vmess",
-      "tag": "🌐 其他地区 (Other) 02 - xiaohe",
+      "tag": "🌐 其他地区 (Other) 01 - xiaohe",
       "server": "104.24.0.1",
       "server_port": 8443,
       "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
@@ -51,16 +28,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 其他地区 (Other) 01 - xiaohe",
-        "🌐 其他地区 (Other) 02 - xiaohe"
+        "🌐 其他地区 (Other) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 其他地区 (Other) 01 - xiaohe",
-        "🌐 其他地区 (Other) 02 - xiaohe"
+        "🌐 其他地区 (Other) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
