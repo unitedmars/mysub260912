@@ -5,31 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - xiaohe
-  server: 77.83.247.149
-  port: 443
-  udp: true
-  type: vless
-  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
-    short-id: 1b430b2d
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 02 - xiaohe
-  server: 107.149.35.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇮 芬兰 (Finland) 03 - xiaohe
-  server: fi-outgress.cdn.msemse.ru
+  server: 144.31.150.14
   port: 443
   udp: true
   type: vless
@@ -41,6 +17,53 @@ proxies:
     short-id: 56cf3d9448b626bf
   servername: fi-outgress.cdn.msemse.ru
   client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 02 - xiaohe
+  server: 65.109.219.49
+  port: 443
+  udp: true
+  type: vless
+  uuid: fc27b8cf-e2d4-4e72-a6bb-b87c73476257
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 5jZHFhjZlqvsukF_WDvL5JRukrPOyqQb144NbPJdjV4
+    short-id: e0a9a29791b649a4
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 03 - xiaohe
+  server: 107.149.35.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇮 芬兰 (Finland) 04 - xiaohe
+  server: 89.22.224.146
+  port: 43788
+  udp: true
+  type: vless
+  uuid: 6fbd9bd1-ccd4-4e2f-a918-a0f871965763
+  tls: true
+  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+- name: 🇫🇮 芬兰 (Finland) 05 - xiaohe
+  server: 95.85.251.241
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 8e45bf00-1479-42fc-93b4-2afea7940557
+  sni: fi.sk33t.lol
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -49,6 +72,8 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 01 - xiaohe
   - 🇫🇮 芬兰 (Finland) 02 - xiaohe
   - 🇫🇮 芬兰 (Finland) 03 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 04 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -57,5 +82,7 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 01 - xiaohe
   - 🇫🇮 芬兰 (Finland) 02 - xiaohe
   - 🇫🇮 芬兰 (Finland) 03 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 04 - xiaohe
+  - 🇫🇮 芬兰 (Finland) 05 - xiaohe
 rules:
 - MATCH,PROXIES
